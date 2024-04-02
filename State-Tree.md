@@ -5,3 +5,10 @@
 * Transitions allow the state tree to go to other branches based on a condition
 Reference: https://docs.unrealengine.com/5.0/en-US/overview-of-state-tree-in-unreal-engine/
 * Category for UPROPERTY in InstanceData determines what kind of value it is (Input, Output, Parameter)
+# Evaluators
+
+# Tasks
+
+# Variables
+
+# External Data
