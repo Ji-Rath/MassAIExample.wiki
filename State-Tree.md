@@ -14,3 +14,6 @@ More helpful information located here: [Unreal Engine State Tree Information](ht
 * The order that you place your tasks within a branch determines the execution order. (top to bottom)
 * If your tasks are async and require time to evaluate. One solution is to run the task in a parent node. Then, have a child node listen for when the async action is finished. An example is shown in the StateTreeExample plugin and also in the City Sample project for finding/claiming/using smart objects.
 * It is not required to return successful/failure when a task is finished. For example, a task whose sole purpose is to find a random location on the map does not need to return successful when it finds a spot. This is because the move to task which uses the location will tell the state tree when its finished.
+
+# Mass State Tree
+* Designing a task to work with mass requires C++ and some boilerplate code
